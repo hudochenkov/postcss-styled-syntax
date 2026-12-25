@@ -42,7 +42,7 @@
 	},
 	"prettier": "prettier-config-hudochenkov",
 	"dependencies": {
-		"typescript": "^6.0.3"
+		"typescript": "^7.1.2"
 	},
 	"peerDependencies": {
 		"postcss": "^8.5.1"
@@ -61,6 +61,6 @@
 		"prettier-config-hudochenkov": "^0.4.0"
 	},
 	"engines": {
-		"node": ">=14.17"
+		"node": ">=20.16.0"
 	}
 }

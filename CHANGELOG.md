@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 This project adheres to [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+* Use TypeScript 7 for parsing
+* Dropped support for Node.js versions below 20.16
+* Fixed start position of a component if there is a space or a comment before a template literal
+* Fixed skipping of a whole file if it has a `styled` call without arguments, e. g. `styled.div()`
+* Errors from TypeScript itself are no longer silently ignored
+
 ## 0.7.4
 
 * Add missing default export after migrating the package to ESM
